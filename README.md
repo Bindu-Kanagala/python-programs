@@ -32,6 +32,7 @@ This repository contains Python programs that I have practised while learning Py
 | Sum of Digits | Calculate the sum of digits |
 | Word Split | Split a sentence into words |
 | Tuple Concatenation | Combine two tuples |
+|Fibonaciiii|  add previous two numbers
 
 ## Technologies Used
 - Python 3
