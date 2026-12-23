@@ -32,7 +32,6 @@ This repository contains Python programs that I have practised while learning Py
 | Sum of Digits | Calculate the sum of digits |
 | Word Split | Split a sentence into words |
 | Tuple Concatenation | Combine two tuples |
-|Fibonaciiii|  add previous two numbers
 
 ## Technologies Used
 - Python 3
@@ -42,8 +41,4 @@ This repository contains Python programs that I have practised while learning Py
 - Improve Python programming skills.
 - Understand programming logic.
 - Practise problem-solving.
-- Prepare for Python technical interviews.
-
-
----
-⭐ Thank you for visiting my repository!
+- Prepare for Python technical interviews
