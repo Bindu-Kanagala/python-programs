@@ -1,4 +1,4 @@
-# Python Programs 🐍
+# Python Programs 
 
 Welcome to my Python Programs repository!
 
@@ -32,6 +32,7 @@ This repository contains Python programs that I have practised while learning Py
 | Sum of Digits | Calculate the sum of digits |
 | Word Split | Split a sentence into words |
 | Tuple Concatenation | Combine two tuples |
+|Fibonacii series  |adding the previous two numbers to get the next number.
 
 ## Technologies Used
 - Python 3
